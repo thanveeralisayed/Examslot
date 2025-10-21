@@ -75,6 +75,19 @@ namespace Examslot.Controllers
         }
 
 
+        [HttpPost]
+        public IActionResult UpdateCourse(int id, Course ucourse)
+        {
+            var course = courses.FirstOrDefault(x=>x.id==id);
+            if(course == null)
+                return NotFound();
+            course.name = ucourse.name;
+            course.description = ucourse.description;
+
+            return Ok(course);
+        }
+
+
     }
 }
 
