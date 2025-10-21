@@ -1,0 +1,6 @@
+@Examslot_HostAddress = http://localhost:5010
+
+GET {{Examslot_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
